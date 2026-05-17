@@ -1,0 +1,100 @@
+body{
+    background-color: #FFCC33;
+    font-family: "Oswald";
+    src: url("../fonts/Oswald-VariableFont_wght.ttf") format("truetype");
+    font-weight: 200 700;
+    font-style: normal;
+}
+.logo{
+    font-size: 50px;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 37px;
+    width: 100%;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-size: 40px;
+}
+.menu{
+    display: flex;
+    gap: 50px;
+}
+.card-catalog{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card-catalog > div{
+    width: 400px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+.card-catalog > div button{
+    background-color: #FFD700;
+    padding: 13px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+.shop-block{
+   max-width: 600px;
+    display: flex;
+}
+.bbb{
+    text-align: center;
+}
+.shop-block p{
+    font-size: 18px;
+}
+.fakt{
+    max-width: 640px;
+}
+.shop-fakt{
+    display: flex;
+    gap: 30px;
+}
+.fakt h3{
+    text-align: center;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.video8 a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+.video8{
+    display: flex;
+    gap: 20px;
+
+}
+.ggg{
+    display: flex;
+    gap: 15px;
+}
+@media (max-width: 1000px){
+    .menu{
+        display: none;
+    }
+    .shop-fakt{
+        flex-direction: column;
+        margin: auto;
+        width: 70%;
+    }
+    footer{
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+}
